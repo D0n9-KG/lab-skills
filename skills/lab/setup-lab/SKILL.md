@@ -51,7 +51,7 @@ Show drafts and let the user edit before writing:
 - `docs/agents/research.md`, from [research-conventions.md](./research-conventions.md)
 - `RESEARCH_STANDARDS.md` at the repo root, from [RESEARCH_STANDARDS.md](./RESEARCH_STANDARDS.md). `/code-review` reads it as the Standards axis.
 - `.gitignore` lines for the raw-output location and for build caches such as `__pycache__/`, so generated files stay out of the repo
-- a `### Research conventions` entry in the existing `## Agent skills` block, pointing at `docs/agents/research.md`
+- a `### Research conventions` entry in the existing `## Agent skills` block, pointing at `docs/agents/research.md` and telling agents to read `lab/STATUS.md` first when it exists
 
 Create `lab/` lazily, when `lab-notebook` first has something to write. Check that the written file map covers every markdown file already in the repo; list the ones it does not, and ask whether to move them or add them to the map.
 
