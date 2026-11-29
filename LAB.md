@@ -51,4 +51,4 @@ git merge upstream/main
 
 ## 流程
 
-不确定该用哪个 skill 时，输入 `/ask-lab`。
+不确定该用哪个 skill 时，输入 `/ask-lab`。完整的流程、用法、多智能体嵌入和维护说明见 [GUIDE.md](./GUIDE.md)。
