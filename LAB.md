@@ -1,0 +1,40 @@
+# lab-skills
+
+这是 [mattpocock/skills](https://github.com/mattpocock/skills) 的 fork，面向科研项目。原则：上游文件尽量不动，新能力放在新文件里，这样合并上游更新时冲突最少。
+
+## 相比上游改了什么
+
+新增四个 skill，在 `skills/lab/`：
+
+| skill | 类型 | 作用 |
+| --- | --- | --- |
+| `setup-lab` | 用户调用 | 科研项目的启动。先走原版 setup（本地 markdown 作 tracker），再问记录放哪、什么算检查、哪些由你拍板，写出 `docs/agents/research.md` 和 `RESEARCH_STANDARDS.md` |
+| `to-protocol` | 用户调用 | `to-spec` 的科研版：假设、设计、成功/失败/不确定的判据，实验前定好 |
+| `lab-notebook` | 模型调用 | 实验日志（只追加、带日期、失败也记）和结论台账（每条结论挂证据，状态由你确认） |
+| `ask-lab` | 用户调用 | 科研流程的路由器 |
+
+修改上游的 5 个文件，每处只有一两行，都是措辞层面：
+
+- `implement`：研究项目里按 `research.md` 的检查做，并记录每次运行
+- `diagnosing-bugs`：触发词加"实验结果异常"，回路手段补一句科研做法
+- `domain-modeling`、`GLOSSARY-FORMAT.md`：词汇表可收符号、指标、数据集
+- `ADR-FORMAT.md`：决策标准加"重做代价高"
+
+清单文件：`plugin.json` 改名为 `lab-skills` 并登记新 skill，`marketplace.json` 改名为 `lab`。版本号没动，避免合并上游时冲突。
+
+## 科研审查不另写 skill
+
+`code-review` 会自动读取仓库里的标准文件和 `.scratch/` 下的规格文件。把方法标准放进 `RESEARCH_STANDARDS.md`，把协议放进 `.scratch/<项目>/protocol.md`，原版 `code-review` 就能审研究。
+
+## 同步上游
+
+```
+git fetch upstream
+git merge upstream/main
+```
+
+冲突只可能出现在上面列的 5 个文件和两个清单文件里。
+
+## 流程
+
+不确定该用哪个 skill 时，输入 `/ask-lab`。

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Ask Lab"
+  short_description: "Find the right research skill or flow"
+policy:
+  allow_implicit_invocation: false
