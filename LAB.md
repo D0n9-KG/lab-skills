@@ -26,6 +26,20 @@
 
 `code-review` 会自动读取仓库里的标准文件和 `.scratch/` 下的规格文件。把方法标准放进 `RESEARCH_STANDARDS.md`，把协议放进 `.scratch/<项目>/protocol.md`，原版 `code-review` 就能审研究。
 
+## 文件治理
+
+文件分三类，各有各的规矩：
+
+| 类别 | 例子 | 规矩 |
+| --- | --- | --- |
+| 现状 | `GLOSSARY.md`、`lab/STATUS.md` | 只有一份，每个关口后重写 |
+| 历史 | 实验日志、结论状态历史、ADR | 只追加；一个研究任务结束后写收尾记录并归档到 `.scratch/_archive/` |
+| 临时 | handoff 文件、试跑分支、原始输出 | 按 `research.md` 里的保留规则处理，删除需要你批准 |
+
+`research.md` 里有一份文件地图，规定 markdown 文件只能放哪里；Agent 不许新建 `SUMMARY.md` 这类总结文件。`lab-notebook/scripts/lab-lint.py` 在每个关口前运行，只报告不修改，检查：地图之外的文件、没被引用的旧日志、已完成未归档的任务、坏链接、没有证据或没经你确认的结论、STATUS 与台账不一致或过期。
+
+多智能体派活（GPT、Gemini）不在这个仓库里，它依赖本机环境，放在个人的 `~/.claude/skills/delegate/`。这里的 skill 只说"另一家模型"，不写具体模型名。
+
 ## 同步上游
 
 ```

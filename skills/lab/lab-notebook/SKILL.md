@@ -43,7 +43,7 @@ New files go only where the file map in `docs/agents/research.md` allows. Never 
 An **effort** is one protocol with its tasks and notebook entries. It ends when its claims have reached a status or the user abandons it. Closing is a gate: propose it, and the user decides.
 
 1. Write a `closure` entry: what was asked, what was found, each claim with its status, what the next effort should know, what was left undone.
-2. Move `.scratch/<effort>/` to `.scratch/_archive/<effort>/`. Notebook entries stay where they are.
+2. Move `.scratch/<effort>/` to `.scratch/_archive/<effort>/`. Notebook entries stay where they are. Then repair the links the move broke, in both directions: links in the ledger, STATUS and entries that pointed into the old path, and relative links inside the moved files, which sit one directory deeper now. A path is not a finding, so this is the one rewrite that history allows. Run the lint to confirm none is left.
 3. Rewrite `lab/STATUS.md`.
 4. List the raw outputs the retention rules now allow cleaning up, and ask. Never delete without an answer.
 

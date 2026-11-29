@@ -40,7 +40,7 @@ What this changes. One line.
 ## Rules
 
 - A field that cannot be filled reads `unavailable: <why>`. Never leave it blank.
-- The only edit an existing entry takes is a `**Superseded by**: <entry>` line. The new entry carries `**Supersedes**: <entry>`.
+- The only edits an existing entry takes are a `**Superseded by**: <entry>` line, and a repaired link when a file it points to has moved. The new entry carries `**Supersedes**: <entry>`.
 - An entry about a failed run states the failure as observed (error, wrong output, divergence) before any explanation. Explanations are hypotheses and are labelled so.
 - A `closure` entry names the effort, lists each claim with its status, says what the next effort should know and what was left undone. Its Provenance section may read `not applicable`.
 - Large artefacts are never pasted in. The entry holds the path and, where cheap, a checksum.

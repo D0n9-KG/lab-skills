@@ -102,6 +102,15 @@ def check_efforts(files):
             report("effort", name, "every task is resolved but the effort is not archived")
 
 
+def check_links(files):
+    for rel, text in files.items():
+        for target in re.findall(r"\]\(([^)#\s]+)(?:#[^)]*)?\)", text):
+            if re.match(r"[a-z][a-z0-9+.-]*:", target, re.I):
+                continue
+            if not (ROOT / rel).parent.joinpath(target).resolve().exists():
+                report("link", rel, f"points to {target}, which does not exist")
+
+
 def last_status(section):
     lines = re.findall(r"^- \d{4}-\d\d-\d\d (\w+):(.*)$", section, re.M)
     return lines[-1] if lines else (None, "")
@@ -151,7 +160,7 @@ def check_status(files):
 
 def main():
     files = markdown_files()
-    for check in (check_file_map, check_orphans, check_efforts, check_claims, check_status):
+    for check in (check_file_map, check_orphans, check_efforts, check_links, check_claims, check_status):
         check(files)
     print("\n".join(problems) if problems else "lab-lint: no problems")
     return 1 if problems else 0
