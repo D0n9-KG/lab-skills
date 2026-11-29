@@ -13,12 +13,15 @@
 | `lab-notebook` | 模型调用 | 实验日志（只追加、带日期、失败也记）和结论台账（每条结论挂证据，状态由你确认） |
 | `ask-lab` | 用户调用 | 科研流程的路由器 |
 
-修改上游的 5 个文件，每处只有一两行，都是措辞层面：
+修改上游的 8 个文件，每处只有一两行：
 
 - `implement`：研究项目里按 `research.md` 的检查做，并记录每次运行
 - `diagnosing-bugs`：触发词加"实验结果异常"，回路手段补一句科研做法
 - `domain-modeling`、`GLOSSARY-FORMAT.md`：词汇表可收符号、指标、数据集
 - `ADR-FORMAT.md`：决策标准加"重做代价高"
+- `research`：研究项目里笔记放进文件地图，没核对过的引用标"未核实"
+- `grilling`：碰到光靠谈话难以决定的问题，提示你考虑做原型，由你决定做不做
+- `prototype`：研究项目里的试跑，只是参考，不当证据，用 lab-notebook 记录
 
 清单文件：`plugin.json` 改名为 `lab-skills` 并登记新 skill，`marketplace.json` 改名为 `lab`。版本号没动，避免合并上游时冲突。
 

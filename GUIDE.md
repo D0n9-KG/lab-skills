@@ -24,9 +24,9 @@
 | 审查 | 规范轴（Fowler 代码异味）加规格轴 | 仍是 `code-review`：规范轴读 `RESEARCH_STANDARDS.md`，规格轴读协议 |
 | 文件治理 | 没有归档和清理 | 现状、历史、临时三类，文件地图，收尾归档，`lab-lint` |
 | 多智能体 | 同一 harness 里的子 Agent | 跨模型角色（GPT、Gemini），在你个人目录里，不进仓库 |
-| 对上游的改动 | 无 | 6 个上游文件各改几行，新增 4 个 skill，其余原样，仍可合并上游 |
+| 对上游的改动 | 无 | 8 个上游文件各改几行，新增 4 个 skill，其余原样，仍可合并上游 |
 
-新增的 4 个 skill：`setup-lab`、`to-protocol`、`lab-notebook`、`ask-lab`。改过的 6 个上游文件：`implement`、`diagnosing-bugs`、`research`、`domain-modeling` 的 `SKILL.md`、`GLOSSARY-FORMAT.md`、`ADR-FORMAT.md`。
+新增的 4 个 skill：`setup-lab`、`to-protocol`、`lab-notebook`、`ask-lab`。改过的 8 个上游文件：`implement`、`diagnosing-bugs`、`research`、`grilling`、`prototype`、`domain-modeling` 的 `SKILL.md`、`GLOSSARY-FORMAT.md`、`ADR-FORMAT.md`。
 
 ## 二、完整流程与操作
 
