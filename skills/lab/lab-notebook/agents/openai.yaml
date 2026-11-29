@@ -1,0 +1,3 @@
+interface:
+  display_name: "Lab Notebook"
+  short_description: "Record runs, results and claims"

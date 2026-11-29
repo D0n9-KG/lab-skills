@@ -1,0 +1,5 @@
+interface:
+  display_name: "Setup Lab"
+  short_description: "Configure a research project for the lab skills"
+policy:
+  allow_implicit_invocation: false

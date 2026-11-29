@@ -1,0 +1,5 @@
+interface:
+  display_name: "To Protocol"
+  short_description: "Write a research protocol before any run"
+policy:
+  allow_implicit_invocation: false

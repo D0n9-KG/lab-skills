@@ -12,6 +12,8 @@ Call the Skill tool with "tdd" where possible, at pre-agreed seams.
 
 Run typechecking regularly, single test files regularly, and the full test suite once at the end.
 
+In a research project (`docs/agents/research.md` exists), the checks are the ones that file names, and each run is recorded as it finishes: call the Skill tool with "lab-notebook".
+
 Once done, call the Skill tool with "code-review" to review the work.
 
 Commit your work to the current branch.
