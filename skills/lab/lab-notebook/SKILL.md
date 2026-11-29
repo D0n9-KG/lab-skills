@@ -29,3 +29,26 @@ Locations come from `docs/agents/research.md`. The defaults are `lab/notebook/` 
 - A claim's evidence changes: append a line to its status history.
 
 An entry is done when every field of its format is filled, or marked `unavailable: <why>`.
+
+## Three kinds of file
+
+- **The present** is kept in one place and rewritten: `GLOSSARY.md` and `lab/STATUS.md` (format: [STATUS-FORMAT.md](./STATUS-FORMAT.md)). Rewrite STATUS at every gate.
+- **History** is appended and never rewritten: notebook entries, the ledger's status history, ADRs.
+- **Temporary** files expire: handoff files, pilot branches, raw outputs. The retention rules in `docs/agents/research.md` say when. Deleting anything needs the user's approval.
+
+New files go only where the file map in `docs/agents/research.md` allows. Never create a summary, report or notes file: findings go in a notebook entry, and the present state goes in STATUS.
+
+## Closing an effort
+
+An **effort** is one protocol with its tasks and notebook entries. It ends when its claims have reached a status or the user abandons it. Closing is a gate: propose it, and the user decides.
+
+1. Write a `closure` entry: what was asked, what was found, each claim with its status, what the next effort should know, what was left undone.
+2. Move `.scratch/<effort>/` to `.scratch/_archive/<effort>/`. Notebook entries stay where they are.
+3. Rewrite `lab/STATUS.md`.
+4. List the raw outputs the retention rules now allow cleaning up, and ask. Never delete without an answer.
+
+Only open efforts live directly under `.scratch/`.
+
+## Lint
+
+Before each gate, run `python scripts/lab-lint.py` from the project root, using the script in this skill's folder. It reports and never changes a file. Fix what is yours (a missing pointer, a stale STATUS, a file outside the file map). Bring the rest to the user.

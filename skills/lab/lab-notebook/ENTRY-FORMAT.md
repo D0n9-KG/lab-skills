@@ -6,7 +6,7 @@ One file per entry: `lab/notebook/YYYY-MM-DD-<slug>.md`. Two entries on one day 
 # <Short title: what was run or analysed>
 
 **Date**: YYYY-MM-DD
-**Kind**: run | analysis | failure | decision-note
+**Kind**: run | analysis | failure | decision-note | closure
 **Task**: pointer to the experiment task and the protocol hypothesis it bears on
 
 ## What was done
@@ -42,4 +42,5 @@ What this changes. One line.
 - A field that cannot be filled reads `unavailable: <why>`. Never leave it blank.
 - The only edit an existing entry takes is a `**Superseded by**: <entry>` line. The new entry carries `**Supersedes**: <entry>`.
 - An entry about a failed run states the failure as observed (error, wrong output, divergence) before any explanation. Explanations are hypotheses and are labelled so.
+- A `closure` entry names the effort, lists each claim with its status, says what the next effort should know and what was left undone. Its Provenance section may read `not applicable`.
 - Large artefacts are never pasted in. The entry holds the path and, where cheap, a checksum.

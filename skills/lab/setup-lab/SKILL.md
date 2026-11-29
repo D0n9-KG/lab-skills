@@ -32,7 +32,7 @@ That setup writes the `## Agent skills` block. Reuse it; never create a second b
 
 One section, one answer, then the next. Lead each section with the recommended answer so the user can accept it in a word. Skip a section when exploration already settled it.
 
-**A. Records.** Defaults: notebook entries in `lab/notebook/`, the claim ledger at `lab/claims.md`, protocols at `.scratch/<effort>/protocol.md`. Ask where raw outputs live. They are the **primary source**: usually outside git, never edited, cited by path.
+**A. Records.** Defaults: notebook entries in `lab/notebook/`, the claim ledger at `lab/claims.md`, protocols at `.scratch/<effort>/protocol.md`. Ask where raw outputs live. They are the **primary source**: usually outside git, never edited, cited by path. Ask how long they are kept, and what the project adds to the **file map**: the only places a markdown file may live. Deleting anything needs the user's approval.
 
 **B. Provenance.** Default fields per run: code version, data version, config, seed, command, environment, result path. Ask what else this project needs (model and API versions, prompt version, hardware, cost).
 
@@ -52,7 +52,7 @@ Show drafts and let the user edit before writing:
 - `RESEARCH_STANDARDS.md` at the repo root, from [RESEARCH_STANDARDS.md](./RESEARCH_STANDARDS.md). `/code-review` reads it as the Standards axis.
 - a `### Research conventions` entry in the existing `## Agent skills` block, pointing at `docs/agents/research.md`
 
-Create `lab/` lazily, when `lab-notebook` first has something to write.
+Create `lab/` lazily, when `lab-notebook` first has something to write. Check that the written file map covers every markdown file already in the repo; list the ones it does not, and ask whether to move them or add them to the map.
 
 ### 5. Done
 

@@ -18,8 +18,8 @@ The **main flow** runs question, then evidence, then claim. Each stage ends at a
 6. **Plan.** `/to-tickets`: experiment tasks as tracer bullets. The smallest end-to-end run comes first, then widen. Gate: you accept the breakdown.
 7. **Run.** `/implement` one task per fresh session. It builds code with `/tdd`, runs the project's checks, and records each run through the `lab-notebook` skill. A wrong or unstable result goes to `/diagnosing-bugs`.
 8. **Review.** `/code-review` against the protocol (Spec axis) and `RESEARCH_STANDARDS.md` (Standards axis), by a different model family where you can.
-9. **Conclude.** The `lab-notebook` claim ledger. Gate: you ratify what each claim says.
-10. **Loop or write up.** Back to step 3 or 2, or into writing, where every sentence traces to a ledger entry.
+9. **Conclude.** The `lab-notebook` claim ledger. Gate: you ratify what each claim says. Then rewrite `lab/STATUS.md`.
+10. **Close, then loop or write up.** Close the effort: a closure entry, then archive its tasks (`lab-notebook` has the steps). Then back to step 3 or 2, or into writing, where every sentence traces to a ledger entry.
 
 ## Alongside
 
@@ -34,4 +34,4 @@ Keep steps 3 to 6 in one unbroken context window. Each run starts fresh from its
 
 ## Before every gate
 
-Say in your own words what you are deciding and why the alternatives lost. If you cannot, ask `/wait-what` or start `/teach` before deciding. Agents may propose; a gate you cannot explain is a gate you did not pass.
+Have the agent run the lab lint (`lab-notebook` says how) and fix what it reports. Then say in your own words what you are deciding and why the alternatives lost. If you cannot, ask `/wait-what` or start `/teach` before deciding. Agents may propose; a gate you cannot explain is a gate you did not pass.
