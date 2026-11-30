@@ -15,7 +15,7 @@ Locations come from `docs/agents/research.md`. The defaults are `lab/notebook/` 
 ## Rules
 
 - **Append only.** Add an entry; never rewrite one. A correction is a new entry, and the old entry takes a "Superseded by" marker and nothing else.
-- **Date everything**, and name the code version a result came from.
+- **Date everything**, and name the code version a result came from. Where the project uses git, the code is committed before a run so that version is a real commit; a run from a dirty tree says so in its entry.
 - **Record failures and dead ends** as fully as successes. A run that did not work is a result: it stops the next session repeating it.
 - **Point, don't copy.** Raw outputs, logs and papers are primary sources. They stay where they are, and entries cite them by path or URL. Quote numbers exactly as measured.
 - **Facts are the agent's, decisions are the user's.** Record what a run showed. A claim becomes `supported` or `refuted` only when the user ratifies it. Until then it is a proposal.

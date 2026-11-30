@@ -22,7 +22,7 @@ Read what exists; assume nothing:
 
 Read `../../engineering/setup-matt-pocock-skills/SKILL.md` and follow it for the issue tracker and domain docs, with these defaults:
 
-- **Issue tracker**: local markdown. A research ticket is an experiment task, and solo work needs no remote.
+- **Issue tracker**: the repo setup's own recommendation (GitHub when a remote points there). Offer local markdown when there is no remote. A research ticket is an experiment task.
 - **Triage labels**: skip. `triage` handles incoming software issues.
 - **Domain docs**: single-context. The glossary holds notation, metrics and datasets as well as concepts.
 

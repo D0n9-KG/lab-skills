@@ -8,7 +8,7 @@
 
 | skill | 类型 | 作用 |
 | --- | --- | --- |
-| `setup-lab` | 用户调用 | 科研项目的启动。先走原版 setup（本地 markdown 作 tracker），再问记录放哪、什么算检查、哪些由你拍板（预算和重试次数不预设，到时候和你商量），写出 `docs/agents/research.md` 和 `RESEARCH_STANDARDS.md` |
+| `setup-lab` | 用户调用 | 科研项目的启动。先走原版 setup（有 GitHub 远程就用 GitHub，没有远程才提议本地 markdown），再问记录放哪、什么算检查、哪些由你拍板（预算和重试次数不预设，到时候和你商量），写出 `docs/agents/research.md` 和 `RESEARCH_STANDARDS.md` |
 | `to-protocol` | 用户调用 | `to-spec` 的科研版：假设、设计、成功/失败/不确定的判据，实验前定好 |
 | `lab-notebook` | 模型调用 | 实验日志（只追加、带日期、失败也记）和结论台账（每条结论挂证据，状态由你确认） |
 | `ask-lab` | 用户调用 | 科研流程的路由器 |
