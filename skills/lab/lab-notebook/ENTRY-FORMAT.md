@@ -30,7 +30,7 @@ Numbers as measured, with the spread when there are replicates. Pointers to figu
 
 ## Against the criteria
 
-The protocol criterion this speaks to, and the verdict: met, not met, or inconclusive. Anything unexpected.
+What was expected, and whether the result matched; if not, say so first. Then the protocol criterion this speaks to and the verdict: met, not met, or inconclusive.
 
 ## Next
 

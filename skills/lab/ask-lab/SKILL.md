@@ -16,7 +16,7 @@ The **main flow** runs question, then evidence, then claim. Each stage ends at a
 4. **Pilot.** A question words cannot settle (does it show any signal at small scale?) takes a detour: `/handoff` out, `/prototype` in a fresh session, `/handoff` back with what it showed.
 5. **Protocol.** `/to-protocol`: hypotheses, design, and the criteria for supported, refuted and inconclusive, fixed before anything runs. Gate: you approve it.
 6. **Plan.** `/to-tickets`: experiment tasks as tracer bullets. The smallest end-to-end run comes first, then widen. Gate: you accept the breakdown.
-7. **Run.** `/implement` one task per fresh session. It builds code with `/tdd`, runs the project's checks, and records each run through the `lab-notebook` skill. A wrong or unstable result goes to `/diagnosing-bugs`.
+7. **Run.** `/implement` one task per fresh session. It builds code with `/tdd`, runs the project's checks, and records each run through the `lab-notebook` skill. A wrong or unstable result goes to `/diagnosing-bugs`. A result that is not what you expected stops the flow: nothing further runs until you and the agent have talked it through and decided the way forward, which may mean amending the protocol, reopening the grilling, or dropping the line.
 8. **Review.** `/code-review` against the protocol (Spec axis) and `RESEARCH_STANDARDS.md` (Standards axis), by a different model family where you can.
 9. **Conclude.** The `lab-notebook` claim ledger. Gate: you ratify what each claim says. Then rewrite `lab/STATUS.md`.
 10. **Close, then loop or write up.** Close the effort: a closure entry, then archive its tasks (`lab-notebook` has the steps). Then back to step 3 or 2, or into writing, where every sentence traces to a ledger entry.

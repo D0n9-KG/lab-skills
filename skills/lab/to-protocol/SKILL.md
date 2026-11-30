@@ -30,7 +30,7 @@ The one question this protocol answers, in glossary terms.
 
 ## Hypotheses
 
-H1, H2, and so on. Each one: the claim, then "refuted if <observation>".
+H1, H2, and so on. Each one: the claim, what the user expects to see, then "refuted if <observation>". Without a stated expectation a surprise cannot be noticed.
 
 ## Prior knowledge
 
