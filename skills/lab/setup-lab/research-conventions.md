@@ -23,11 +23,11 @@ Project additions: `<model and API versions, prompt version, hardware, cost>`
 | --- | --- | --- |
 | `<name>` | `<command>` | `<what it catches>` |
 
-## Budget and runs
+## Runs
 
-- Budget: `<compute / API / time>`
-- Long jobs: `<where they run, how a finish is noticed>`
-- Stop rule: a failed run is retried at most twice, then the user decides.
+Only if there is something worth recording: where runs happen, anything with a cost. Otherwise leave this section out.
+
+- `<where runs happen, and any cost worth tracking>`
 
 ## Gates
 
@@ -36,7 +36,7 @@ The user decides:
 - the research question and the hypotheses
 - the protocol, its metrics and its baselines
 - the wording of every claim marked `supported` or `refuted`
-- any delete, any spend beyond budget, anything sent outside the project
+- any delete, any spend the user has not agreed, anything sent outside the project
 
 ## Vocabulary
 

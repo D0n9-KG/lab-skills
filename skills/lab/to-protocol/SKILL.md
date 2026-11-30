@@ -56,9 +56,9 @@ What result would make the user change their mind?
 
 The checks that must pass before a run counts (see `docs/agents/research.md`).
 
-## Budget and stop rules
+## Cost and stop rules
 
-Compute, API cost and time. When to stop, and when to hand back to the user.
+Only what the user has stated: a cost limit, or when to stop and hand back. Leave this section out if nothing was said.
 
 ## Out of scope
 

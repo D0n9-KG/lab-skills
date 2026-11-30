@@ -38,7 +38,7 @@ One section, one answer, then the next. Lead each section with the recommended a
 
 **C. Checks.** Ask what plays the part of tests here: known-answer checks on toy inputs, leakage checks, seed determinism, reproducing a published baseline. Collect the command for each that exists.
 
-**D. Budget and runs.** Ask for the compute, API and time budget, where long jobs run, and how a finished job is noticed. Default stop rule: a failed run is retried at most twice, then it goes back to the user.
+**D. Runs.** Ask only whether runs have a cost worth recording (hardware, paid services, long jobs) and where they run. If not, skip it and write nothing. Everything else about how runs go is agreed with the user when the work comes up.
 
 **E. Gates.** Default: the user decides the research question and hypotheses, the protocol with its metrics and baselines, the wording of each claim, and any delete, overspend or send. Ask what to add or relax.
 
