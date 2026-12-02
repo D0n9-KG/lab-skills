@@ -21,6 +21,8 @@ The **main flow** runs question, then evidence, then claim. Each stage ends at a
 9. **Conclude.** The `lab-notebook` claim ledger. Gate: you ratify what each claim says. Then rewrite `lab/STATUS.md`.
 10. **Close, then loop or write up.** Close the effort: a closure entry, then archive its tasks (`lab-notebook` has the steps). Then back to step 3 or 2, or into writing, where every sentence traces to a ledger entry.
 
+The flow is not a straight line. When evidence knocks out a candidate (a method, a dataset, a hypothesis), go back to the step that produced it, not to the start, and record the rejected candidate and the evidence as an ADR so nobody researches it again.
+
 ## Alongside
 
 - `/wait-what`: a message did not land. `/teach`: learn a concept over several sessions, grounded in the project's glossary.

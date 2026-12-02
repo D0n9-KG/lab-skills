@@ -19,7 +19,7 @@ Locations come from `docs/agents/research.md`. The defaults are `lab/notebook/` 
 - **Record failures and dead ends** as fully as successes. A run that did not work is a result: it stops the next session repeating it.
 - **Point, don't copy.** Raw outputs, logs and papers are primary sources. They stay where they are, and entries cite them by path or URL. Quote numbers exactly as measured.
 - **Facts are the agent's, decisions are the user's.** Record what a run showed. A claim becomes `supported` or `refuted` only when the user ratifies it. Until then it is a proposal.
-- **Stop on surprise.** If a result differs from what the protocol or the user expected, or shows that something the plan rests on was wrong, record the entry and then stop. Say what was expected and what happened, and wait. Start no further task and rerun nothing with changed settings until the user has decided the way forward.
+- **Stop on surprise.** If a result or a research finding differs from what the protocol or the user expected, or shows that something the plan rests on was wrong, record the entry and then stop. Say what was expected and what happened, and wait. Start no further task and rerun nothing with changed settings until the user has decided the way forward.
 - **Label exploratory work.** An analysis chosen after seeing results says so.
 
 ## When to write
